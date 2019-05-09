@@ -1,0 +1,19 @@
+# Welcome to the smartplant-device wiki!
+
+### Team Members
+Daria Galal*
+ 
+Felix Ståhl
+
+Anton Herulin
+
+Martin Tillberg
+***
+## Contents
+1 Introduction & Prerequisites
+
+2 Setup IBM Cloud Platform & Device
+
+3 Setup Device Software
+
+4 Dummy Data Algorithms
