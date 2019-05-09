@@ -14,6 +14,6 @@ Martin Tillberg
 
 2 [Setup IBM Cloud Platform & Device](https://github.com/tillber/smartplant-device/wiki/2-Setup-IBM-Cloud-Platform-&-Device)
 
-3 Setup Device Software
+3 [Setup Device Software](https://github.com/tillber/smartplant-device/wiki/3-Setup-Device-Software)
 
 4 Dummy Data Algorithms
