@@ -16,4 +16,4 @@ Martin Tillberg
 
 3 [Setup Device Software](https://github.com/tillber/smartplant-device/wiki/3-Setup-Device-Software)
 
-4 Dummy Data Algorithms
+4 [Dummy Data Algorithms](https://github.com/tillber/smartplant-device/wiki/4-Dummy-Data-Algorithms)
