@@ -12,7 +12,7 @@ Martin Tillberg
 ## Contents
 1 [Introduction & Prerequisites](https://github.com/tillber/smartplant-device/wiki/1-Introduction-&-Prerequisites)
 
-2 Setup IBM Cloud Platform & Device
+2 [Setup IBM Cloud Platform & Device](https://github.com/tillber/smartplant-device/wiki/2-Setup-IBM-Cloud-Platform-&-Device)
 
 3 Setup Device Software
 
