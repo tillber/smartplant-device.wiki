@@ -1,4 +1,4 @@
-# Welcome to the smartplant-device wiki!
+# Welcome to SmartPlant's device wiki!
 
 ### Team Members
 Daria Galal*
@@ -8,6 +8,8 @@ Felix Ståhl
 Anton Herulin
 
 Martin Tillberg
+
+_*Responsible developer_
 ***
 ## Contents
 1 [Introduction & Prerequisites](https://github.com/tillber/smartplant-device/wiki/1-Introduction-&-Prerequisites)
